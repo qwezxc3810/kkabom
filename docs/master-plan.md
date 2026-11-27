@@ -118,6 +118,7 @@
 | [legal-risk.md](legal-risk.md) | 법적·사업적 위험 | legal-risk |
 | [roadmap.md](roadmap.md) | 단계·MVP·KPI | roadmap |
 | [phase0-plan.md](phase0-plan.md) | Phase 0 실행 순서, 나/Claude/GPT 역할, 판정표 | (신규) |
+| [competitiveness-discussion.md](competitiveness-discussion.md) | 경쟁력 검토 토론용 (GPT와 판단) | (신규) |
 | [review-response.md](review-response.md) | Issue #1 반영 이력, 이번 개편 변경점, GPT 재리뷰 쟁점 | review-response |
 
 28개 후보 문서를 14개(마스터플랜 포함)로 통합했고, v1.2에서 실행 계획 1개를 추가했다. 분리 기준은 "한 사람이 한 번에 결정하는 단위"다.

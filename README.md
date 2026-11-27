@@ -10,7 +10,7 @@
 
 - 최종 기획·설계 단계 (Phase 0 이전). **애플리케이션 코드, 패키지, 서버, 제휴 가입 없음.**
 - 최상위 기준 문서: [docs/master-plan.md](docs/master-plan.md)
-- 버전: 마스터플랜 v1.1 (GPT 재리뷰 조건부 승인 + 사용자 결정 반영). Phase 0 검증 계획만 진행 가능, 구현·출시 미승인.
+- 버전: **마스터플랜 v1.2 확정** (GPT 서비스 방향 승인). 다음 단계: [Phase 0 실행 계획](docs/phase0-plan.md). 구현·출시는 Phase 0 결과 후 별도 승인.
 - 기획 리뷰: [Issue #1](https://github.com/qwezxc3810/kkabom/issues/1) (열린 상태 유지)
 
 ## 문서
@@ -29,7 +29,8 @@
 | [business-model](docs/business-model.md) | 수익원, 시뮬레이션, 비용 |
 | [architecture](docs/architecture.md) | 기술 스택, DB 설계, 보안, 개인정보, 관리자 |
 | [legal-risk](docs/legal-risk.md) | 법적·사업적 위험 |
-| [roadmap](docs/roadmap.md) | 단계·MVP·KPI |
+| [roadmap](docs/roadmap.md) | 단계·보상 게이트·MVP·KPI |
+| [phase0-plan](docs/phase0-plan.md) | Phase 0 실행 순서, 나/Claude/GPT 역할 분담, 판정표 |
 | [review-response](docs/review-response.md) | 리뷰 반영 이력, 미검증 사항, GPT 재리뷰 쟁점 |
 
 ## 기술 (선정안, 미확정)

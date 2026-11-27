@@ -1,16 +1,36 @@
-# 까봄 (가제) — 일상 식품 탐험
-> 먹기 전에, 한번 까봄.
-바코드로 식품 영양성분·원재료를 확인하고 비교한다. 소비자가 직접 판단하도록 객관적 정보를 제공한다.
-## 핵심 경험
-스캔 → 발견 → 맞까봄(두 제품 비교) → 공유 → 나만의 도감.
-식품 자체에 종합 점수, 등급, 건강 우열 또는 섭취 권고를 부여하지 않는다. 탐험 재미는 발견 기록에만 적용한다.
+# 까봄 (KKABOM)
+
+> 먹기 전에, 한번 까봄. · 먹기 전에 까봄, 먹어보고 같이봄.
+
+바코드·사진·검색으로 포장 식품의 영양성분·원재료·첨가물·알레르기 표시를 같은 기준으로 확인하고, 비슷한 제품과 비교하고, 실제 소비자 경험과 구매처까지 이어주는 식품 정보 플랫폼.
+
+**정보는 객관적으로, 경험은 자유롭게.** 까봄은 식품에 점수·등급·건강 우열·섭취 권고를 매기지 않는다.
+
+## 상태
+
+- 최종 기획·설계 단계 (Phase 0 이전). **애플리케이션 코드, 패키지, 서버, 제휴 가입 없음.**
+- 최상위 기준 문서: [docs/master-plan.md](docs/master-plan.md)
+- 기획 리뷰: [Issue #1](https://github.com/qwezxc3810/kkabom/issues/1) (재리뷰 대기)
+
 ## 문서
-- [브랜드](docs/brand.md)
-- [스토리보드](docs/storyboard.md)
-- [흐름](docs/user-flow.md)
-- [영양정보 표시 기준](docs/scoring.md) (기존 경로 유지)
-- [데이터](docs/data-sources.md)
-- [로드맵](docs/roadmap.md)
-- [리뷰 반영](docs/review-response.md)
-## 기술
-React + TypeScript PWA, ZXing 후보, 로컬 기록, 서버 API 프록시 및 DB는 검증 후 선택. 무료 티어 시작 목표이며 비용 보장 없음. 판매 기능 없음. 현재 기획 단계, 구현 금지.
+
+| 문서 | 내용 |
+|---|---|
+| [master-plan](docs/master-plan.md) | 서비스 정의, 절대 원칙, 기능 구조, 수익·단계 요약, 문서 지도 |
+| [strategy](docs/strategy.md) | 시장·경쟁·차별화, 독립 사업성 검토 18문항 |
+| [product-spec](docs/product-spec.md) | 기능 명세 |
+| [ux](docs/ux.md) | 브랜드, 메뉴·정보구조, 사용자 흐름, 스토리보드 S-01~S-17 |
+| [nutrition-standard](docs/nutrition-standard.md) | 영양정보 표시·계산·비교 기준 |
+| [data](docs/data.md) | 데이터 출처·검증·OCR·링크 분석·데이터 전략 |
+| [commerce](docs/commerce.md) | 구매 연결, 제휴, 직접 제휴, 가격 비교, 광고 분리 |
+| [community](docs/community.md) | 같이봄 리뷰·모더레이션 |
+| [rewards](docs/rewards.md) | 포인트·혜택몰·리워드 경제 |
+| [business-model](docs/business-model.md) | 수익원, 시뮬레이션, 비용 |
+| [architecture](docs/architecture.md) | 기술 스택, DB 설계, 보안, 개인정보, 관리자 |
+| [legal-risk](docs/legal-risk.md) | 법적·사업적 위험 |
+| [roadmap](docs/roadmap.md) | 단계·MVP·KPI |
+| [review-response](docs/review-response.md) | 리뷰 반영 이력, 미검증 사항, GPT 재리뷰 쟁점 |
+
+## 기술 (선정안, 미확정)
+
+React + TypeScript PWA → Capacitor 앱 패키징, Supabase(Postgres·Auth·Edge Functions), BarcodeDetector + ZXing, 온디바이스 OCR 우선. Phase 0 검증 후 확정. → [architecture](docs/architecture.md)

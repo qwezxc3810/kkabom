@@ -10,7 +10,8 @@
 
 - 최종 기획·설계 단계 (Phase 0 이전). **애플리케이션 코드, 패키지, 서버, 제휴 가입 없음.**
 - 최상위 기준 문서: [docs/master-plan.md](docs/master-plan.md)
-- 기획 리뷰: [Issue #1](https://github.com/qwezxc3810/kkabom/issues/1) (재리뷰 대기)
+- 버전: 마스터플랜 v1.1 (GPT 재리뷰 조건부 승인 + 사용자 결정 반영). Phase 0 검증 계획만 진행 가능, 구현·출시 미승인.
+- 기획 리뷰: [Issue #1](https://github.com/qwezxc3810/kkabom/issues/1) (열린 상태 유지)
 
 ## 문서
 
@@ -24,7 +25,7 @@
 | [data](docs/data.md) | 데이터 출처·검증·OCR·링크 분석·데이터 전략 |
 | [commerce](docs/commerce.md) | 구매 연결, 제휴, 직접 제휴, 가격 비교, 광고 분리 |
 | [community](docs/community.md) | 같이봄 리뷰·모더레이션 |
-| [rewards](docs/rewards.md) | 포인트·혜택몰·리워드 경제 |
+| [rewards](docs/rewards.md) | 리뷰·정보 기여 보상, 회원 활동 등급, 혜택몰, 리워드 경제 |
 | [business-model](docs/business-model.md) | 수익원, 시뮬레이션, 비용 |
 | [architecture](docs/architecture.md) | 기술 스택, DB 설계, 보안, 개인정보, 관리자 |
 | [legal-risk](docs/legal-risk.md) | 법적·사업적 위험 |

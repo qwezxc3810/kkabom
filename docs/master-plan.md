@@ -118,6 +118,7 @@
 | [legal-risk.md](legal-risk.md) | 법적·사업적 위험 | legal-risk |
 | [roadmap.md](roadmap.md) | 단계·MVP·KPI | roadmap |
 | [phase0-plan.md](phase0-plan.md) | Phase 0 실행 순서, 나/Claude/GPT 역할, 판정표 | (신규) |
+| [prototype-plan.md](prototype-plan.md) | Phase 0 검증용 시제품 범위 (MVP 아님) | (신규) |
 | [competitiveness-discussion.md](competitiveness-discussion.md) | 경쟁력 검토 토론용 (GPT와 판단) | (신규) |
 | [review-response.md](review-response.md) | Issue #1 반영 이력, 이번 개편 변경점, GPT 재리뷰 쟁점 | review-response |
 
